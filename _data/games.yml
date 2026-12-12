@@ -810,4 +810,11 @@
   txid: "3db5311fb25bec439fc39542813057750c864b77188c90db36b43a2200226325"
   obrazek: "gbr0124.jpg"
   opis: "Gra zakupiona na portalu Vinted."
+
+- id: GBR-0125
+  tytul: "Blodia"
+  region: JP
+  txid: "c130783d32d5a8d6e3bf79d1f0b62e67d2407af81aafcc2fbe9bff9cc0fbdc47"
+  obrazek: "gbr0125.jpg"
+  opis: "Gra zakupiona na portalu olx."
   nowy: true
