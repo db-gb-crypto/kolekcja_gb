@@ -818,3 +818,11 @@
   obrazek: "gbr0125.jpg"
   opis: "Gra zakupiona na portalu olx."
   nowy: true
+
+- id: GBR-0126
+  tytul: "Chibi Maruko-chan 2: Deluxe Maruko World"
+  region: JP
+  txid: "65e64166eb27b0fff30dbabf118d6d1b9298bb8be73c1542e74065a95cf152ff"
+  obrazek: "gbr0126.jpg"
+  opis: "Gra zakupiona na portalu olx."
+  nowy: true
