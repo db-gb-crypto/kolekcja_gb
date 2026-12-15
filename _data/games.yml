@@ -817,12 +817,19 @@
   txid: "c130783d32d5a8d6e3bf79d1f0b62e67d2407af81aafcc2fbe9bff9cc0fbdc47"
   obrazek: "gbr0125.jpg"
   opis: "Gra zakupiona na portalu olx."
-  nowy: true
 
 - id: GBR-0126
   tytul: "Chibi Maruko-chan 2: Deluxe Maruko World"
   region: JP
   txid: "65e64166eb27b0fff30dbabf118d6d1b9298bb8be73c1542e74065a95cf152ff"
   obrazek: "gbr0126.jpg"
+  opis: "Gra zakupiona na portalu olx."
+  nowy: true
+
+- id: GBR-0127
+  tytul: "Kizuchida Quiz da Gen-San Da!"
+  region: JP
+  txid: "b9173b1deb7803f07b8c8d99fe3e33a04fd3d1ebb145dbf68e4fa9cce8ae96c2"
+  obrazek: "gbr0127.jpg"
   opis: "Gra zakupiona na portalu olx."
   nowy: true
