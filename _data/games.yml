@@ -824,12 +824,18 @@
   txid: "65e64166eb27b0fff30dbabf118d6d1b9298bb8be73c1542e74065a95cf152ff"
   obrazek: "gbr0126.jpg"
   opis: "Gra zakupiona na portalu olx."
-  nowy: true
 
 - id: GBR-0127
   tytul: "Kizuchida Quiz da Gen-San Da!"
   region: JP
   txid: "b9173b1deb7803f07b8c8d99fe3e33a04fd3d1ebb145dbf68e4fa9cce8ae96c2"
   obrazek: "gbr0127.jpg"
+  opis: "Gra zakupiona na portalu olx."
+
+- id: GBR-0128
+  tytul: "Pachiokun Puzzle Castle"
+  region: JP
+  txid: "cf9c7bc7ff000dd124192e6f5b3a7a08c5f914378b414baf54017d3f1c33cdb8"
+  obrazek: "gbr0128.jpg"
   opis: "Gra zakupiona na portalu olx."
   nowy: true
