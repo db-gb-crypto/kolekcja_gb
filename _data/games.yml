@@ -838,4 +838,11 @@
   txid: "cf9c7bc7ff000dd124192e6f5b3a7a08c5f914378b414baf54017d3f1c33cdb8"
   obrazek: "gbr0128.jpg"
   opis: "Gra zakupiona na portalu olx."
+
+- id: GBR-0129
+  tytul: "Momotaro Dengeki: Momotaro Thunderbolt"
+  region: JP
+  txid: "3353f6a5e05e797383256539c4b22c77a17797618a80864368806c6ec999640a"
+  obrazek: "gbr0129.jpg"
+  opis: "Gra zakupiona na portalu olx."
   nowy: true
