@@ -845,4 +845,11 @@
   txid: "3353f6a5e05e797383256539c4b22c77a17797618a80864368806c6ec999640a"
   obrazek: "gbr0129.jpg"
   opis: "Gra zakupiona na portalu olx."
+
+- id: GBR-0130
+  tytul: "Meitantei Conan: Chika Yūenchi Satsujin Jiken"
+  region: JP
+  txid: "0e69ea670ce00f642d2426492855b76239a13d3728a34bfe03334551b22b3f2b"
+  obrazek: "gbr0130.jpg"
+  opis: "Gra zakupiona na portalu olx."
   nowy: true
