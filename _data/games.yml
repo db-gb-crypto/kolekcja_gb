@@ -859,4 +859,11 @@
   txid: "40307382e3422f3551cc807d326e9ba62f98a50bed3072cd67b020d1ab17c3ef"
   obrazek: "gbr0131.jpg"
   opis: "Gra zakupiona na portalu Vinted."
+
+- id: GBR-0132
+  tytul: "Fist of the North Star: 10 Big Brawls for the King of the Universe!"
+  region: JP
+  txid: "029d3f6e8be5c81130d198647b646af7ebb122ad657e1f3c00f225b065f904eb"
+  obrazek: "gbr0132.jpg"
+  opis: "Gra zakupiona na portalu Vinted."
   nowy: true
